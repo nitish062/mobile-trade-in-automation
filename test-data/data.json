@@ -1,0 +1,15 @@
+{
+  "user": { "username": "demo", "password": "demo123" },
+  "pickup": { "phone": "9876543210", "pincode": "141001", "date": "2030-01-15" },
+  "quotes": [
+    { "name": "good condition", "model": "iPhone 13", "screenCracked": false, "batteryWeak": false, "hasCharger": true, "price": 30000 },
+    { "name": "cracked screen", "model": "iPhone 13", "screenCracked": true, "batteryWeak": false, "hasCharger": true, "price": 21000 },
+    { "name": "weak battery", "model": "Samsung S22", "screenCracked": false, "batteryWeak": true, "hasCharger": true, "price": 21250 },
+    { "name": "no charger", "model": "OnePlus 11", "screenCracked": false, "batteryWeak": false, "hasCharger": false, "price": 21700 }
+  ],
+  "invalidPickups": [
+    { "field": "phone", "value": "12345", "error": "Enter a valid 10-digit mobile number" },
+    { "field": "pincode", "value": "14A", "error": "Enter a valid 6-digit pincode" },
+    { "field": "date", "value": "2020-01-01", "error": "Choose today or a future date" }
+  ]
+}

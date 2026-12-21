@@ -1,0 +1,15 @@
+{
+  "name": "mobile-trade-in-automation",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node app/server.js",
+    "test": "playwright test",
+    "bdd": "cucumber-js",
+    "report": "playwright show-report",
+    "demo": "playwright test tests/e2e --headed"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.66.1"
+  }
+}
